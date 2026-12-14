@@ -15,7 +15,7 @@ Else
 6.	Return 0
  
 Program:
-
+```
 #include <stdio.h>
 
 struct Person
@@ -56,7 +56,7 @@ int main()
     return 0;
 }
 
-
+```
 Output:
 
 <img width="420" height="386" alt="image" src="https://github.com/user-attachments/assets/7afd7bfb-bd5e-4531-af75-da55c0f82c2a" />
